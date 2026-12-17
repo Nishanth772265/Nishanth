@@ -34,6 +34,21 @@ body {
   animation: portraitFloat 6s ease-in-out infinite;
   box-shadow: 0 25px 80px rgba(0,0,0,.48), 0 0 45px rgba(139,124,255,.18);
 }
+.profile-frame {
+  position: relative;
+  z-index: 1;
+}
+
+.float-chip {
+  position: absolute;
+  z-index: 10;
+}
+
+.profile-visual {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+}
 .profile-frame img { transform: translateZ(18px); }
 .profile-frame img {
   width: 100%;
