@@ -15,6 +15,7 @@
 
 
 /* ===== 3D motion upgrade ===== */
+
 :root { --glow: rgba(139,124,255,.28); }
 body {
   background:
@@ -32,37 +33,6 @@ body {
 .profile-frame {
   transform-style: preserve-3d;
   animation: portraitFloat 6s ease-in-out infinite;
-}
-
-/* FIX: Floating labels always in front */
-.hero-art.profile-art {
-  position: relative !important;
-  isolation: isolate;
-  overflow: visible !important;
-}
-
-.profile-frame {
-  position: relative !important;
-  z-index: 2 !important;
-}
-
-.floating-chip {
-  position: absolute !important;
-  z-index: 9999 !important;
-  display: flex !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-  pointer-events: auto;
-}
-
-.chip-top {
-  top: 5% !important;
-  right: -5% !important;
-}
-
-.chip-bottom {
-  bottom: 5% !important;
-  left: -5% !important;
 }
 .orbit-one { animation: orbitSpin 18s linear infinite; }
 .orbit-two { animation: orbitSpin 25s linear infinite reverse; }
